@@ -39,7 +39,7 @@ export const projects = [
     name: 'Eldokan',
     image: eldokan,
     text: 'An online store with catalog, cart and checkout, and a dashboard where merchants manage products, orders and sales. I build and maintain its interfaces at I\u2060-\u2060Technology.',
-    stack: [['React', 'react'], ['TypeScript', 'typescript'], ['Tailwind CSS', 'tailwind']],
+    stack: [['React', 'react'], ['JavaScript', 'javascript'], ['Tailwind CSS', 'tailwind']],
     url: 'https://sell.eldokan.com/',
     action: 'Open Eldokan',
     note: 'where merchants live',
