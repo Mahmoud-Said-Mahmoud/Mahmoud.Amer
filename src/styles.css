@@ -190,7 +190,9 @@ figcaption { margin-top: 18px; font: 400 36px/1 var(--hand); color: var(--navy);
 .talk h2 { font-size: clamp(44px, 8vw, 116px); line-height: 1.03; letter-spacing: -0.06em; max-width: 9em; }
 .talk > div > p:not(.chap, .acts, .note) { margin: 32px 0 38px; font-size: 20px; color: var(--slate); }
 .talk .chap { transform-origin: center; }
-.shy { display: flex; flex-direction: row-reverse; align-items: flex-end; gap: 8px; margin: 14px 260px 0 0; rotate: -3deg; }
+.phone { margin-top: 44px; font: 400 clamp(58px, 7vw, 92px)/1 var(--hand); letter-spacing: .02em; color: var(--blue); text-decoration: none; rotate: -2deg; transition: color .25s; }
+.phone:hover { color: var(--cyan); }
+.shy { display: flex; flex-direction: row-reverse; align-items: flex-end; gap: 8px; margin: 12px 60px 0 0; rotate: -3deg; }
 .shy svg { width: 40px; margin-bottom: 14px; }
 .talk .acts { justify-content: center; }
 .talk .acts a:not(.btn) { padding: 9px 0; text-decoration-color: var(--cyan); text-decoration-thickness: 2px; overflow-wrap: anywhere; }
@@ -227,7 +229,7 @@ footer a:hover { color: var(--cyan); }
   .start svg { width: 32px; }
   .job-card.flip .tag { flex-direction: row-reverse; }
   .job-card.flip .tag svg { scale: none; }
-  .shy { margin-right: 60px; }
+  .shy { margin-right: 20px; }
   .polite { top: calc(100% + 6px); }
   .kit { margin-top: 52px; }
   .kit > div:not(.main) { grid-template-columns: minmax(0, 1fr); margin-inline: 0; padding-block: 28px; }

@@ -8,6 +8,7 @@ import vCss from './assets/v-css.webp'
 
 export const links = {
   whatsapp: 'https://wa.me/201012661145',
+  phone: '01012661145',
   email: 'ma7moudamer2020@gmail.com',
   linkedin: 'https://www.linkedin.com/in/mahmoud-amer~',
   github: 'https://github.com/Mahmoud-Said-Mahmoud',

@@ -264,6 +264,7 @@ export default function App() {
               <a className="btn" href={links.whatsapp}><Logo name="whatsapp" />Message me on WhatsApp</a>
               <a href={'mailto:' + links.email}>{links.email}</a>
             </p>
+            <a className="phone" href={'tel:+2' + links.phone} aria-label={'Call me on ' + links.phone}>{links.phone}</a>
             <Note className="shy" box="0 0 60 60" d="M52 54 C28 52 12 36 14 8 M3 21 L14 6 L26 20">don’t be shy</Note>
           </div>
         </section>
